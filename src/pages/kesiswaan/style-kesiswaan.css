@@ -1,0 +1,113 @@
+/* Mengatur background halaman utama */
+.kesiswaan {
+    background-color: #f4f6f9;
+    /* Warna abu-abu terang seperti latar belakang website */
+    padding: 50px 20px;
+    display: flex;
+    justify-content: center;
+    /* Membuat kotak putih berada di tengah-tengah layar */
+}
+
+/* Membuat Kotak Putih (Card) Tempat Dokumen Berada */
+.content-box {
+    background: #ffffff;
+    width: 100%;
+    max-width: 1100px;
+    /* Membatasi lebar kotak putih agar tidak memenuhi layar */
+    padding: 40px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    /* Efek bayangan halus di tepi kotak */
+    border-radius: 4px;
+}
+
+/* Mengatur Judul Tulisan */
+.title-page {
+    font-family: 'Arial', sans-serif;
+    color: #2c3e50;
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 35px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Mengatur Posisi & Ukuran Bingkai PDF */
+.pdf-wrapper {
+    display: flex;
+    justify-content: center;
+    /* Menaruh iframe tepat di tengah kotak putih */
+    width: 100%;
+}
+
+.pdf-iframe {
+    width: 85%;
+    /* Membuat iframe tidak mentok ke kanan-kiri (mirip contoh gambar) */
+    height: 800px;
+    /* Memberikan tinggi yang cukup agar slide/halaman dokumen memanjang ke bawah */
+    border: 1px solid #dcdde1;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+
+/* ==========================================================================
+   MEDIA QUERY KHUSUS LAYAR HP - HALAMAN KESISWAAN (Maks 768px)
+   ========================================================================== */
+@media (max-width: 768px) {
+
+    /* 1. WADAH UTAMA (Section & Content Box) */
+    .kesiswaan {
+        padding: 90px 5% !important;
+        /* Memperkecil jarak atas-bawah dan kanan-kiri */
+    }
+
+    .content-box {
+        display: flex;
+        /* Mengaktifkan Flexbox */
+        flex-direction: column;
+        /* Memastikan isi tersusun dari atas ke bawah */
+        align-items: center;
+        /* Menengahkan seluruh isi konten */
+        width: 100% !important;
+        /* Memaksa lebar 100% agar pas dengan layar */
+        padding: 20px 15px !important;
+        /* Memperkecil padding di dalam kotak konten */
+        box-sizing: border-box;
+    }
+
+    /* 2. TEKS JUDUL */
+    .title-page {
+        font-size: 20px !important;
+        /* Mengecilkan teks agar lebih estetik di HP */
+        text-align: center;
+        /* Memastikan teks rata tengah */
+        line-height: 1.4;
+        margin-bottom: 24px !important;
+        /* Jarak antara judul dan kotak PDF */
+        width: 100%;
+    }
+
+    /* 3. PENAMPIL DOKUMEN PDF */
+    .pdf-wrapper {
+        width: 100% !important;
+        /* Mengambil seluruh lebar layar HP yang tersisa */
+        height: 65vh !important;
+        /* Tinggi disesuaikan 65% dari tinggi layar HP agar nyaman */
+        border-radius: 12px;
+        /* Memberikan efek lengkung estetik pada ujung kotak PDF */
+        overflow: hidden;
+        /* Memotong bagian PDF yang meluber keluar dari lengkungan */
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        /* Opsional: Memberi bayangan agar lebih menonjol */
+        background-color: #f1f5f9;
+        /* Warna latar belakang selagi PDF memuat */
+    }
+
+    .pdf-iframe {
+        width: 100% !important;
+        height: 100% !important;
+        border: none !important;
+        /* Menghapus garis bingkai standar iframe */
+        display: block;
+        /* Menghilangkan celah kosong di bawah iframe */
+    }
+}

@@ -1,0 +1,210 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+:root {
+    --primary: #1e3a5f;
+    --bg: #f5f7fb;
+    --text: #0f172a;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+main section {
+    scroll-margin-top: 96px;
+}
+/* ==========================================================================
+   BAGIAN HOME / JUMBOTRON
+   ========================================================================== */
+.home {
+    position: relative;
+    /* Gunakan min-height saja agar tingginya fleksibel mengikuti layar */
+    min-height: 100vh;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.home-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('/src/assets/gedung_fix2.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    animation: zoomIn 20s ease-in-out infinite alternate;
+    filter: brightness(0.9);
+    /* Menggelapkan gambar sedikit */
+    z-index: 0;
+}
+
+.home-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* Ini adalah kode gradient transparan yang sebelumnya hilang */
+    background: linear-gradient(rgba(0, 40, 100, 0.547), rgba(0, 20, 60, 0.774));
+    z-index: 1;
+}
+
+.home-content {
+    position: relative;
+    z-index: 2;
+    /* Memastikan teks berada di atas overlay dan gambar */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 0 20px;
+}
+.home-subtitle {
+    font-size: 16px;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.home-title {
+    font-size: 40px;
+    max-width: 800px;
+    margin-bottom: 20px;
+    line-height: 1.3;
+}
+
+.home-subtitle {
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.home-title {
+    font-size: clamp(2rem, 4vw, 3.3rem);
+    max-width: 900px;
+}
+
+.home-btn {
+    border-radius: 999px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    margin-top: 30px;
+}
+
+.home-btn:hover {
+    color: var(--primary);
+}
+
+.home-btn {
+    display: inline-block;
+    padding: 12px 30px;
+    border: 2px solid white;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+button.registrasi-btn {
+    background-color: #447fcd;
+    color: #ffffff;
+    border: none;
+    font-size: 14px;
+    padding: 8px 20px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+button.registrasi-btn:hover {
+    transform: translateY(-1px);
+}
+
+
+.home-btn:hover {
+    background: white;
+}
+
+@keyframes zoomIn {
+    0% {
+        transform: scale(1);
+    }
+
+    100% {
+        transform: scale(1.1);
+    }
+}
+
+/* ==========================================================================
+   MEDIA QUERY KHUSUS LAYAR HP & TABLET (Maksimal 768px)
+   ========================================================================== */
+@media (max-width: 768px) {
+
+    /* 1. Pengaturan Container Utama Home */
+    .home {
+        min-height: 100vh;
+        /* Memastikan background memenuhi layar HP */
+    }
+
+    .home-content {
+        padding: 0 5%;
+        /* Memberikan jarak responsif 5% di sisi kiri dan kanan HP */
+    }
+
+    /* 2. Menyesuaikan Ukuran Teks agar tidak kebesaran di layar sempit */
+    .home-title {
+        font-size: 26px !important;
+        /* Diperkecil untuk layar HP */
+        line-height: 1.4;
+        margin-bottom: 15px;
+    }
+
+    .home-subtitle {
+        font-size: 12px !important;
+        letter-spacing: 1px;
+        margin-bottom: 10px;
+    }
+
+    /* 3. Menyesuaikan Ukuran Tombol Daftar Sekarang */
+    .home-btn {
+        padding: 10px 24px;
+        font-size: 14px;
+        margin-top: 15px;
+        width: 80%;
+        /* Membuat tombol sedikit memanjang di HP agar mudah diklik */
+        max-width: 250px;
+    }
+
+    /* 4. Pengaturan Tambahan untuk Grid & Card (Jika nanti dipakai) */
+    .grid {
+        grid-template-columns: 1fr;
+        /* Memaksa elemen grid menjadi 1 baris ke bawah */
+    }
+
+    .card {
+        font-size: 14px;
+    }
+}
+
+
+.card.show {
+    opacity: 1;
+    transform: translateY(0);
+    transition: all 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}

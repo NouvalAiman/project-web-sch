@@ -1,0 +1,366 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #1b2845;
+    background: #fff;
+}
+
+.container {
+    width: 90%;
+    max-width: 1300px;
+    margin: auto;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero-tentang-sekolah {
+    position: relative;
+    background: linear-gradient(90deg, rgb(249, 249, 249) 40%, rgba(253, 253, 253, 0.85) 60%, rgba(255, 255, 255, 0.24) 100%),
+        url('https://images.unsplash.com/photo-1541339907198-e08756dedf3f?q=80&w=1200') no-repeat center right;
+    background-size: cover;
+    padding: 140px 8% 20px 8%;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.hero-left {
+    max-width: 600px;
+    margin-left: 80px;
+}
+
+.hero-left h1 {
+    font-size: 46px;
+    line-height: 1.1;
+    color: #081f59;
+    margin-bottom: 20px;
+}
+
+
+.hero-left p {
+    font-size: 18px;
+    color: #38445f;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+
+/* =========================
+   ABOUT
+========================= */
+
+.about {
+    padding: 40px 330px;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    align-items: start;
+}
+
+.about-text h2 {
+    font-size: 32px;
+    color: #081f59;
+    margin-bottom: 30px;
+}
+
+.about-text p {
+    font-size: 16px;
+    line-height: 1.9;
+    color: #4f5d79;
+    margin-bottom: 25px;
+}
+
+.btn-secondary {
+    display: inline-block;
+    background: #0b2f7a;
+    color: white;
+    text-decoration: none;
+    padding: 18px 30px;
+    border-radius: 10px;
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+.about-image img {
+    width: 100%;
+    border-radius: 20px;
+    display: block;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.feature-card {
+    background: #fff;
+    padding: 35px 25px;
+    border-radius: 20px;
+    text-align: center;
+    border: 1px solid #eef1f6;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, .04);
+}
+
+.icon {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: #f3f7ff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto auto 20px;
+    font-size: 34px;
+}
+
+.feature-card h3 {
+    margin-bottom: 15px;
+    color: #081f59;
+    font-size: 16px;
+}
+
+.feature-card p {
+    color: #67748f;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+/* =========================
+   STATS
+========================= */
+
+.stats {
+    padding: 40px 330px;
+}
+
+.stats-wrapper {
+    background: #07286f;
+    border-radius: 18px;
+    padding: 30px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.stat-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    color: white;
+}
+
+.stat-icon {
+    min-width: 80px;
+    width: 80px;
+    height: 80px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 38px;
+}
+
+.stat-item h3 {
+    font-size: 34px;
+    margin-bottom: 5px;
+}
+
+.stat-item h4 {
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.stat-item p {
+    color: rgba(255, 255, 255, .8);
+    font-size: 14px;
+}
+
+/* ==========================================================================
+   MEDIA QUERY KHUSUS LAYAR HP & TABLET (Maksimal 768px)
+   ========================================================================== */
+@media (max-width: 768px) {
+
+    /* 1. RESET JARAK EKSTREM (Sangat Penting) */
+    .about,
+    .stats {
+        padding: 40px 5% !important;
+        /* Mengubah padding 330px menjadi jarak aman 5% di HP */
+    }
+
+    .hero-left {
+        margin-left: 0 !important;
+        /* Menghapus dorongan 80px dari kiri */
+        max-width: 100%;
+        text-align: center;
+        /* Memusatkan teks hero di HP agar lebih proporsional */
+    }
+
+    /* 2. PENYESUAIAN BAGIAN HERO (JUMBOTRON) */
+    .hero-tentang-sekolah {
+        padding: 120px 5% 40px 5%;
+        /* Membuat background agak putih transparan di HP agar teks tetap terbaca jelas */
+        background: linear-gradient(rgba(249, 249, 249, 0.9), rgba(255, 255, 255, 0.9)),
+            url('https://images.unsplash.com/photo-1541339907198-e08756dedf3f?q=80&w=1200') no-repeat center;
+        background-size: cover;
+    }
+
+    .hero-left h1 {
+        font-size: 32px !important;
+        /* Diperkecil agar tidak terpotong */
+        margin-bottom: 15px;
+    }
+
+    .hero-left p {
+        font-size: 15px !important;
+    }
+
+    .feature-grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+        /* Paksa jadi 2 kolom (kiri-kanan) */
+        gap: 12px !important;
+        /* Jarak antar kartu diperkecil agar pas di layar HP */
+        margin-top: 10px;
+        /* Sedikit jarak dari teks di atasnya */
+    }
+
+    /* -- Pastikan about-grid tetap 1 kolom (Gambar/teks atas bawah) -- */
+    .about-grid {
+        grid-template-columns: 1fr !important;            gap: 30px;
+    }
+
+    /* Perkecil padding dalam kartu agar muat berdampingan */
+    .feature-card {
+        padding: 20px 10px !important; 
+        border-radius: 15px !important; /* Lengkungan sudut sedikit disesuaikan */
+    }
+    /* Perkecil lingkaran ikon di dalam kartu fitur */
+    .feature-card .icon {
+        width: 45px !important;
+        height: 45px !important;
+        font-size: 22px !important;
+        margin-bottom: 12px !important;
+        /* Jarak ikon ke judul */
+    }
+
+    /* Perkecil judul fitur (Misal: Sekolah Berkualitas) */
+    .feature-card h3 {
+        font-size: 13px !important;
+        margin-bottom: 8px !important;
+        line-height: 1.3;
+    }
+
+    /* Perkecil teks deskripsi (Misal: Kurikulum standar dengan...) */
+    .feature-card p {
+        font-size: 11px !important;
+        line-height: 1.4 !important;
+    }
+    /* 4. PENYESUAIAN TEKS ABOUT & TOMBOL */
+    .about-text h2 {
+        font-size: 26px;
+        text-align: center;
+    }
+
+    .about-text p {
+        font-size: 14px;
+        text-align: justify;
+    }
+
+    .btn-secondary {
+        display: block;
+        width: 100%;
+        /* Tombol dibuat melebar penuh seukuran layar HP */
+        text-align: center;
+        margin-top: 20px;
+    }
+
+
+
+    /* 5. PENYESUAIAN STATISTIK (DATA SEKOLAH) JADI 2 KOLOM */
+    .stats-wrapper {
+        grid-template-columns: repeat(2, 1fr) !important;
+        /* Diubah menjadi 2 kolom (kiri & kanan) */
+        gap: 15px !important;
+        /* Jarak antar kotak diperkecil agar pas di HP */
+        padding: 25px 15px !important;
+        /* Padding kotak biru utama diperkecil */
+    }
+
+    .stat-item {
+        flex-direction: column !important;
+        /* Ikon di atas, teks di bawah */
+        text-align: center;
+        /* Rata tengah */
+        gap: 8px !important;
+        /* Jarak antara ikon dan teks didekatkan */
+        padding-bottom: 0 !important;
+        border-bottom: none !important;
+        /* Menghapus garis bawah agar tidak kotor di tampilan grid */
+    }
+
+    /* Perkecil ukuran Ikon agar tidak memakan tempat di 2 kolom */
+    .stat-icon {
+        min-width: 50px !important;
+        width: 50px !important;
+        height: 50px !important;
+        font-size: 24px !important;
+    }
+
+    /* Perkecil ukuran teks angka (Misal: 1.250+) */
+    .stat-item h3 {
+        font-size: 20px !important;
+        margin-bottom: 0 !important;
+    }
+
+    /* Perkecil judul (Misal: Siswa Aktif) */
+    .stat-item h4 {
+        font-size: 12px !important;
+        margin-bottom: 2px !important;
+        line-height: 1.2;
+    }
+
+    /* Perkecil teks deskripsi */
+    .stat-item p {
+        font-size: 10px !important;
+        line-height: 1.3;
+    }
+}
+
+/* ==========================================================================
+   MEDIA QUERY UNTUK LAYAR TABLET / LAPTOP KECIL (769px - 1200px)
+   ========================================================================== */
+@media (min-width: 769px) and (max-width: 1200px) {
+
+    .about,
+    .stats {
+        padding: 40px 5%;
+        /* Mencegah layar terpotong di laptop kecil/tablet */
+    }
+
+    .stats-wrapper {
+        grid-template-columns: repeat(2, 1fr);
+        /* Statistik jadi 2 kolom di tablet */
+    }
+}

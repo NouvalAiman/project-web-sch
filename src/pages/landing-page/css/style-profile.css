@@ -1,0 +1,203 @@
+.profile {
+    padding: 60px 20px;
+    background: linear-gradient(180deg, #ffffff 0%, #eef4ff 100%);
+    text-align: center;
+    min-height: 90vh;
+    height: auto;
+}
+
+.container-profil {
+    width: 90%;
+    max-width: 1200px;
+    width: min(1120px, 92%);
+    margin: 0;
+    padding: 60px 0;
+
+}
+
+.container-profile {
+    width: min(1120px, 92%);
+    margin: 0 auto;
+}
+
+.profile-top {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.profile-text .label {
+    display: inline-block;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    color: var(--accent);
+    margin-bottom: 10px;
+}
+
+.profile-text h1 {
+    font-size: clamp(1.7rem, 2.5vw, 2.4rem);
+    margin-bottom: 14px;
+    line-height: 1.25;
+    color: var(--primary);
+}
+
+.profile-text .description {
+    color: var(--muted);
+    max-width: 56ch;
+}
+
+.profil-image img {
+    width: 100%;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 20px 50px rgba(30, 58, 95, 0.18);
+}
+
+.profile-cards {
+    margin-top: 34px;
+    margin: auto;
+    display: grid;
+    gap: 18px;
+    padding-top: 20px;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+.profile-cards .card {
+    background: var(--surface);
+    border: 1px solid rgba(30, 58, 95, 0.12);
+    border-radius: 16px;
+    text-align: left;
+    padding: 24px;
+    position: relative;
+    overflow: hidden;
+}
+
+.profile-cards .card .icon {
+    margin-bottom: 14px;
+}
+
+.profile-cards .card h3 {
+    font-size: 1rem;
+    margin: 0 0 10px;
+    color: var(--primary);
+}
+
+.profile-cards .card h3::after {
+    display: none;
+}
+
+.profile-cards .card p {
+    color: var(--muted);
+    font-size: 0.95rem;
+}
+
+@media (max-width: 992px) {
+    .profile-top {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-cards {
+        grid-template-columns: 1fr 1fr;
+    }
+
+}
+
+
+/* ==========================================================================
+   MEDIA QUERY KHUSUS PROFILE SEKOLAH (Maksimal 768px)
+   ========================================================================== */
+@media screen and (max-width: 768px) {
+
+    /* 1. MENGATUR PADDING KESELURUHAN AGAR PAS DI HP */
+    .profile {
+        padding: 40px 15px !important;
+        min-height: auto !important;
+    }
+
+    .container-profile {
+        padding: 20px 0 !important;
+    }
+
+    /* ==========================================
+       2. BAGIAN ATAS (TEKS & GAMBAR DITUMPUK KE BAWAH)
+       ========================================== */
+    .profile-top {
+        display: grid !important;
+        grid-template-columns: 1fr !important;
+        /* Paksa teks dan gambar menumpuk 1 kolom ke bawah */
+        gap: 30px !important;
+        text-align: center !important;
+        /* Rata tengah agar lebih rapi saat dilihat di HP */
+    }
+
+    /* Mengecilkan Teks Profil */
+    .profile-text h1 {
+        font-size: 24px !important;
+        /* Judul "Mengenal Sekolah" diperkecil */
+        line-height: 1.3 !important;
+        margin-bottom: 12px !important;
+    }
+
+    .profile-text .description {
+        font-size: 13px !important;
+        /* Teks paragraf diperkecil */
+        line-height: 1.6 !important;
+        margin: 0 auto !important;
+        /* Pastikan paragraf berada di tengah */
+    }
+
+    /* Menyesuaikan proporsi gambar */
+    .profil-image img {
+        width: 100% !important;
+        height: auto;
+        max-height: 250px !important;
+        /* Potong maksimal tinggi gambar agar tidak memakan ruang scroll */
+        object-fit: cover;
+        border-radius: 12px !important;
+        /* Sudut gambar lebih tumpul sedikit */
+    }
+
+
+    /* ==========================================
+       3. BAGIAN KARTU (DIPAKSA 2 KOLOM KE SAMPING)
+       ========================================== */
+    .profile-cards {
+        display: grid !important;
+        grid-template-columns: repeat(2, 1fr) !important;
+        /* KUNCI: Paksa kartu berjejer 2 ke samping */
+        gap: 12px !important;
+        /* Rapatkan celah antar kartu dari 18px menjadi 12px */
+        margin-top: 30px !important;
+    }
+
+    /* Modifikasi kotak kartu agar tidak sesak */
+    .profile-cards .card {
+        padding: 15px 12px !important;
+        /* Kurangi bantalan dalam kartu dari 24px */
+        border-radius: 12px !important;
+    }
+
+    /* Perkecil Ikon */
+    .profile-cards .card .icon {
+        margin-bottom: 10px !important;
+        font-size: 24px !important;
+        /* Asumsi menggunakan font/emoji */
+    }
+
+    /* Perkecil teks di dalam kartu */
+    .profile-cards .card h3 {
+        font-size: 13px !important;
+        /* Judul kartu diperkecil */
+        margin-bottom: 6px !important;
+    }
+
+    .profile-cards .card p {
+        font-size: 11px !important;
+        /* Teks deskripsi kartu diskalakan ke 11px agar ideal di 2 kolom */
+        line-height: 1.4 !important;
+    }
+}

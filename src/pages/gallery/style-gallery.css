@@ -1,0 +1,383 @@
+/* --- RESET & FONTS --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f8fc;
+    color: #333;
+    /* Efek bayangan gedung tipis di background bisa ditambahkan di sini */
+    background-image: url('path-to-building-outline.png');
+    background-repeat: no-repeat;
+    background-position: top right;
+    background-size: contain;
+}
+
+ /* --- HERO SECTION --- */ 
+ .hero-gallery {
+     position: relative;
+     background: linear-gradient(90deg, rgb(249, 249, 249) 40%, rgba(253, 253, 253, 0.85) 60%, rgba(255, 255, 255, 0.24) 100%),
+         url('https://images.unsplash.com/photo-1541339907198-e08756dedf3f?q=80&w=1200') no-repeat center right;
+     background-size: cover;
+     padding: 140px 8% 30px 8%;
+ }
+
+ .hero-content-gallery {
+     max-width: 900px;
+     padding-left: 240px;
+ }
+
+ .hero-gallery h2 {
+     font-size: 42px;
+     color: #0f2c59;
+     font-weight: 700;
+     margin-bottom: 15px;
+ }
+
+ .hero-gallery p {
+     color: #627183;
+     font-size: 15px;
+     line-height: 1.6;
+     margin-bottom: 25px;
+ }
+
+/* --- MAIN LAYOUT --- */
+.main-wrapper {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    gap: 30px;
+    padding-bottom: 40px;
+}
+
+/* --- GALLERY SECTION --- */
+.gallery-section {
+    flex: 3;
+}
+
+.section-title {
+    font-size: 28px;
+    color: #111;
+    margin-bottom: 20px;
+}
+
+.filter-container {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    background: #fff;
+    border: 1px solid #e0e0e0;
+    padding: 8px 18px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 14px;
+    color: #555;
+    transition: all 0.3s;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+    background: #bbdefb;
+    color: #0d47a1;
+    border-color: #bbdefb;
+}
+
+/* Gallery Grid */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.gallery-card {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+
+.card-media {
+    position: relative;
+    height: 170px;
+    background: #e0e0e0;
+}
+
+.card-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.play-button {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 40px;
+    color: rgba(255, 255, 255, 0.9);
+    cursor: pointer;
+}
+
+.card-footer-gallery {
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card-title {
+    font-weight: 600;
+    font-size: 14px;
+    color: #222;
+}
+
+.card-tag {
+    background: #ffe0b2;
+    color: #e65100;
+    font-size: 11px;
+    padding: 3px 10px;
+    border-radius: 4px;
+    font-weight: 500;
+}
+
+/* --- SIDEBAR HIGHLIGHT --- */
+.sidebar-section {
+    flex: 1;
+    min-width: 280px;
+}
+
+.sidebar-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+
+.sidebar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.sidebar-header h3 {
+    font-size: 15px;
+    color: #111;
+}
+
+.action-icons button {
+    background: #f0f4f8;
+    border: none;
+    padding: 6px;
+    margin-left: 4px;
+    border-radius: 50%;
+    cursor: pointer;
+    color: #666;
+}
+
+.sidebar-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.sidebar-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.sidebar-item img {
+    width: 45px;
+    height: 45px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.sidebar-item span {
+    font-size: 13px;
+    font-weight: 500;
+}
+
+/* --- RESPONSIVE ADJUSTMENT --- */
+@media (max-width: 900px) {
+    .main-wrapper {
+        flex-direction: column;
+    }
+
+    .cta-banner {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .cta-left {
+        flex-direction: column;
+    }
+}
+
+
+/* ==========================================================================
+   MEDIA QUERY KHUSUS LAYAR HP - HALAMAN GALERI (Maks 768px)
+   ========================================================================== */
+@media (max-width: 768px) {
+
+    /* 1. HERO SECTION (BAGIAN ATAS) */
+    .hero-gallery {
+        padding: 100px 5% 25px 5%;
+        /* Perkecil padding atas-bawah agar pas di HP */
+        background-position: center;
+        /* Geser background gambar agar fokus ke tengah */
+    }
+
+    .hero-content-gallery {
+        padding-left: 0;
+        /* RESET: Menghapus padding desktop 240px */
+        text-align: center;
+        /* Buat teks judul galeri rata tengah agar rapi */
+        max-width: 100%;
+    }
+
+    .hero-gallery h2 {
+        font-size: 26px;
+        /* Perkecil judul banner utama agar tidak patah berantakan */
+        margin-bottom: 10px;
+    }
+
+    .hero-gallery p {
+        font-size: 13px;
+        /* Perkecil sub-judul banner */
+        margin-bottom: 15px;
+    }
+
+
+    /* 2. LAYOUT UTAMA & JUDUL SEKSI */
+    .main-wrapper {
+        width: 95%;
+        /* Gunakan 95% lebar layar HP agar space kanan-kiri pas */
+        gap: 25px;
+        /* Jarak vertikal antara Grid Foto dengan Sidebar Highlight di bawahnya */
+        padding-bottom: 30px;
+        margin-top: 20px;
+    }
+
+    .section-title {
+        font-size: 20px;
+        /* Perkecil judul "Galeri Foto & Kegiatan" */
+        text-align: center;
+        /* Sentralisasi judul */
+        margin-bottom: 15px;
+    }
+
+
+    /* 3. TOMBOL FILTER KATEGORI (FLEXBOX) */
+    .filter-container {
+        justify-content: center;
+        /* Flexbox: Mengatur semua tombol filter agar berjejer rapi di tengah */
+        gap: 8px;
+        /* Rapatkan celah antar tombol */
+        margin-bottom: 20px;
+    }
+
+    .filter-btn {
+        padding: 6px 14px;
+        /* Perkecil bantalan tombol */
+        font-size: 12px;
+        /* Perkecil teks tombol agar lebih imut dan hemat ruang */
+        border-radius: 15px;
+    }
+
+
+    /* 4. GRID FOTO & KARTU GALERI */
+    .gallery-grid {
+        grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+        /* Responsif otomatis 1 atau 2 kolom sesuai lebar HP */
+        gap: 15px;
+        /* Rapatkan celah antar kartu foto */
+    }
+
+    .gallery-card {
+        border-radius: 10px;
+        /* Sedikit runcingkan sudut kartu agar proporsional */
+    }
+
+    .card-media {
+        height: 150px;
+        /* Kurangi tinggi kotak foto agar tidak terlalu memanjang ke bawah */
+    }
+
+    .play-button {
+        font-size: 34px;
+        /* Perkecil tombol play untuk jenis galeri video */
+    }
+
+    .card-footer-gallery {
+        padding: 12px;
+        /* Sempitkan padding di dalam info kartu */
+    }
+
+    .card-title {
+        font-size: 13px;
+        /* Perkecil nama kegiatan/foto */
+    }
+
+    .card-tag {
+        font-size: 10px;
+        /* Perkecil teks tag kategori (seperti: RPL, Eskul, dll) */
+        padding: 2px 7px;
+    }
+
+
+    /* 5. SIDEBAR HIGHLIGHT KEGIATAN */
+    .sidebar-section {
+        width: 100%;
+        min-width: unset;
+        /* Hapus min-width desktop agar flexbox-nya bisa melebar penuh */
+    }
+
+    .sidebar-card {
+        padding: 15px;
+    }
+
+    .sidebar-header h3 {
+        font-size: 14px;
+        /* Perkecil judul sidebar */
+    }
+
+    .action-icons button {
+        padding: 5px;
+        /* Perkecil tombol jempol & share */
+        font-size: 11px;
+    }
+
+    .sidebar-list {
+        gap: 12px;
+        /* Rapatkan daftar list kegiatan terbaru */
+    }
+
+    .sidebar-item {
+        padding-bottom: 8px;
+        gap: 10px;
+    }
+
+    .sidebar-item img {
+        width: 40px;
+        /* Kecilkan thumbnail foto highlight */
+        height: 40px;
+    }
+
+    .sidebar-item span {
+        font-size: 12px;
+        /* Kecilkan teks link highlight kegiatan */
+    }
+}

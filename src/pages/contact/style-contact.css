@@ -1,0 +1,572 @@
+.btn-daftar {
+    background: #0f2c59;
+    color: #fff;
+    padding: 10px 22px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background 0.3s;
+}
+
+.btn-daftar:hover {
+    background: #1e40af;
+}
+
+/* --- HERO SECTION --- */
+.hero-contact {
+    position: relative;
+    background: linear-gradient(90deg, rgb(249, 249, 249) 40%, rgba(253, 253, 253, 0.85) 60%, rgba(255, 255, 255, 0.24) 100%),
+        url('https://images.unsplash.com/photo-1541339907198-e08756dedf3f?q=80&w=1200') no-repeat center right;
+    background-size: cover;
+    padding: 110px 8% 30px 8%;
+}
+
+.hero-content-contact {
+    max-width: 600px;
+    padding-left: 240px;
+}
+
+.hero-contact h2 {
+    font-size: 46px;
+    color: #0f2c59;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.hero-contact p {
+    color: #627183;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+
+/* --- MAIN CONTENT CONTAINER --- */
+.main-container {
+    max-width: 1200px;
+    margin: 5px auto 60px auto;
+    padding: 0 370px;
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    gap: 30px;
+    position: relative;
+    z-index: 5;
+}
+
+/* --- LEFT COLUMN: INFO & SOSMED --- */
+.left-column {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.card-info {
+    background: #f9f9f9;
+    border-radius: 12px;
+    padding: 15px 25px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02);
+}
+
+
+.card-title {
+    font-size: 20px;
+    font-weight: 700;
+    color: #0f2c59;
+    margin-bottom: 25px;
+}
+
+.info-item {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+    padding-bottom: 22px;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.info-item:last-child {
+    margin-bottom: 0;
+    padding-bottom: 0;
+    border-bottom: none;
+}
+
+.info-icon {
+    width: 46px;
+    height: 46px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    margin-top: 20px;
+}
+
+/* Varian Warna Ikon */
+.icon-blue {
+    background: #eff6ff;
+    color: #2161ec;
+}
+
+.icon-green {
+    background: #f0fdf4;
+    color: #13b44e;
+}
+
+.icon-orange {
+    background: #fff7ed;
+    color: #ea580c;
+}
+
+.icon-red {
+    background: #fef2f2;
+    color: #d92020;
+}
+
+.icon-purple {
+    background: #faf5ff;
+    color: #8929e3;
+}
+
+.info-text h4 {
+    font-size: 13px;
+    font-weight: 600;
+    color: #1e293b;
+    margin-bottom: 2px;
+}
+
+.info-text p {
+    font-size: 12px;
+    color: #64748b;
+    line-height: 1.5;
+}
+
+
+/* --- RIGHT COLUMN: FORM & MAPS --- */
+.right-column {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.form-cta-grid {
+    display: grid;
+    grid-template-columns: 1fr 260px;
+    gap: 20px;
+}
+
+.card-form {
+    background: #f9f9f9;
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02);
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #334155;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    padding: 6px;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    font-size: 13px;
+    color: #334155;
+    background: #fff;
+    outline: none;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #94a3b8;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #0f2c59;
+}
+
+.btn-kirim {
+    background: #0f2c59;
+    color: #fff;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* CTA WhatsApp Card */
+.card-cta-wa {
+    background: #ddeaf9;
+    border-radius: 12px;
+    padding: 30px 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.01);
+}
+
+.card-cta-wa h3 {
+    font-size: 16px;
+    color: #0f2c59;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.card-cta-wa p {
+    font-size: 12px;
+    color: #64748b;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.btn-wa {
+    background: #fff;
+    color: #16a34a;
+    border: 1px solid #16a34a;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+    justify-content: center;
+    transition: all 0.3s;
+}
+
+.btn-wa:hover {
+    background: #16a34a;
+    color: #fff;
+}
+
+/* Maps Section */
+.map-container {
+    position: relative;
+    border-radius: 12px;
+    overflow: hidden;
+    height: 220px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02);
+}
+
+.map-container iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.map-floating-box {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    background: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    max-width: 240px;
+    z-index: 2;
+}
+
+.map-floating-box h4 {
+    font-size: 12px;
+    font-weight: 700;
+    color: #0f2c59;
+    margin-bottom: 4px;
+}
+
+.map-floating-box p {
+    font-size: 11px;
+    color: #64748b;
+    line-height: 1.4;
+    margin-bottom: 8px;
+}
+
+.map-floating-box a {
+    font-size: 11px;
+    color: #2563eb;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+/* --- FOOTER BANNER --- */
+.footer-banner {
+    background: #0f2c59;
+    margin: 0 auto 40px auto;
+    max-width: 1090px;
+    border-radius: 12px;
+    padding: 25px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #fff;
+}
+
+.footer-left {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer-icon-box {
+    width: 45px;
+    height: 45px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+}
+
+.footer-text h3 {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.footer-text p {
+    font-size: 13px;
+    color: #93c5fd;
+}
+
+.btn-spmb {
+    background: #fff;
+    color: #0f2c59;
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* --- RESPONSIVE STYLE --- */
+@media (max-width: 992px) {
+    .main-container {
+        grid-template-columns: 1fr;
+    }
+
+    .form-cta-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* ==========================================================================
+   MEDIA QUERY KHUSUS LAYAR HP - HALAMAN KONTAK (Maks 768px)
+   ========================================================================== */
+@media (max-width: 768px) {
+
+    /* 1. HERO SECTION (HUBUNGI KAMI) */
+    .hero-contact {
+        padding: 80px 5% 30px 5%;
+        /* Perkecil padding atas agar tidak terlalu turun */
+    }
+
+    .hero-content-contact {
+        padding-left: 0;
+        /* RESET: Menghapus padding 240px agar teks ke tengah */
+        text-align: center;
+        max-width: 100%;
+    }
+
+    .hero-contact h2 {
+        font-size: 28px;
+        /* Teks judul dikecilkan agar pas satu baris di HP */
+        margin-bottom: 10px;
+    }
+
+    .hero-contact p {
+        font-size: 13px;
+        /* Ukuran deskripsi dikecilkan */
+        line-height: 1.5;
+    }
+
+    /* 2. MAIN CONTAINER */
+    .main-container {
+        padding: 0 5%;
+        /* RESET: Dari 370px menjadi 5% agar konten muncul penuh */
+        margin-top: 20px;
+        margin-bottom: 40px;
+        gap: 24px;
+    }
+
+    /* 3. INFORMASI KONTAK (KOLOM KIRI) */
+    .card-info {
+        padding: 20px 15px;
+        /* Jarak dalam kotak info dirapatkan */
+    }
+
+    .card-title {
+        font-size: 16px;
+        /* Judul kartu dikecilkan */
+        margin-bottom: 20px;
+    }
+
+    .info-item {
+        gap: 12px;
+        /* Jarak ikon ke teks didekatkan */
+        padding-bottom: 16px;
+    }
+
+    .info-icon {
+        width: 38px;
+        /* Ukuran kotak ikon dikecilkan */
+        height: 38px;
+        font-size: 14px;
+        margin-top: 0;
+        /* Menyeimbangkan posisi ikon di tengah-tengah */
+        align-self: center;
+    }
+
+    .info-text h4 {
+        font-size: 12px;
+    }
+
+    .info-text p {
+        font-size: 11px;
+        line-height: 1.4;
+    }
+
+
+    /* 4. FORM KIRIM PESAN & WHATSAPP (KOLOM KANAN) */
+    .card-form {
+        padding: 20px 15px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        /* Kolom 'Nama' dan 'Email' otomatis susun vertikal */
+        gap: 0;
+    }
+
+    .form-group label {
+        font-size: 12px;
+    }
+
+    .form-group input,
+    .form-group textarea,
+    .form-group select {
+        padding: 8px;
+        /* Dipertebal sedikit agar mudah di-tap jari di HP */
+        font-size: 12px;
+    }
+
+    .btn-kirim {
+        width: 100%;
+        /* Tombol kirim dibuat penuh semuat layar */
+        justify-content: center;
+        padding: 10px;
+        font-size: 12px;
+    }
+
+    .card-cta-wa {
+        padding: 25px 15px;
+    }
+
+    .card-cta-wa h3 {
+        font-size: 14px;
+    }
+
+    .card-cta-wa p {
+        font-size: 11px;
+    }
+
+    .btn-wa {
+        font-size: 12px;
+        padding: 8px;
+    }
+
+
+    /* 5. GOOGLE MAPS & FLOATING BOX */
+    .map-container {
+        height: auto;
+        /* Biarkan tinggi menyesuaikan susunan barunya */
+        display: flex;
+        flex-direction: column;
+        /* Menyusun peta di atas, informasi alamat di bawahnya */
+    }
+
+    .map-container iframe {
+        height: 200px;
+        /* Batasi tinggi petanya saja */
+    }
+
+    .map-floating-box {
+        position: static;
+        /* Mengubah posisi melayang menjadi kotak normal di bawah peta */
+        max-width: 100%;
+        border-radius: 0 0 12px 12px;
+        /* Sudut tumpul hanya di bawah */
+        box-shadow: none;
+        border-top: 1px solid #e2e8f0;
+        padding: 15px;
+    }
+
+
+    /* 6. FOOTER BANNER (CTA SPMB) */
+    .footer-banner {
+        flex-direction: column;
+        /* Flexbox: Teks di atas, tombol di bawah */
+        text-align: center;
+        padding: 20px 15px;
+        margin: 0 5% 30px 5%;
+        gap: 16px;
+    }
+
+    .footer-left {
+        flex-direction: column;
+        /* Flexbox: Ikon sekolah di atas teks tertarik */
+        gap: 10px;
+    }
+
+    .footer-icon-box {
+        width: 40px;
+        height: 40px;
+        font-size: 16px;
+    }
+
+    .footer-text h3 {
+        font-size: 14px;
+    }
+
+    .footer-text p {
+        font-size: 11.5px;
+    }
+
+    .btn-spmb {
+        width: 100%;
+        /* Tombol info SPMB melebar penuh di HP */
+        justify-content: center;
+        font-size: 12px;
+        padding: 10px;
+    }
+}

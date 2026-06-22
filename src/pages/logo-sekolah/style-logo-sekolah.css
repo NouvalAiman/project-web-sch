@@ -1,0 +1,33 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* --- HERO SECTION --- */
+.hero-logo-sekolah {
+    position: relative;
+    background: llinear-gradient(90deg, rgb(249, 249, 249) 40%, rgba(253, 253, 253, 0.85) 60%, rgba(255, 255, 255, 0.24) 100%),
+        url('https://images.unsplash.com/photo-1541339907198-e08756dedf3f?q=80&w=1200') no-repeat center right;
+    background-size: cover;
+    padding: 130px 8% 24px 8%;
+}
+
+.hero-content-logo-sekolah {
+    max-width: 600px;
+    padding-left: 240px;
+}
+
+.hero-content-logo-sekolah h2 {
+    font-size: 42px;
+    color: #0f2c59;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.hero-content-logo-sekolah p {
+    color: #627183;
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}

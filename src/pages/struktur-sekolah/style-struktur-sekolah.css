@@ -1,0 +1,918 @@
+:root {
+    --primary: #1e3a8a;
+    /* Dark Blue - Melambangkan formalitas & pendidikan */
+    --secondary: #0284c7;
+    /* Sky Blue - Modern & Dinamis */
+    --accent: #f59e0b;
+    /* Amber Gold - Prestasi & Kualitas */
+    --dark: #0f172a;
+    /* Charcoal - Untuk keterbacaan teks utama */
+    --light: #f8fafc;
+    /* Off-white - Background yang bersih */
+    --gray: #64748b;
+    /* Muted Gray - Untuk sub-informasi */
+}
+
+body {
+    background-color: var(--light);
+    color: var(--dark);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+.hero-struktur-sekolah {
+    position: relative;
+    background: linear-gradient(90deg, rgb(249, 249, 249) 40%, rgba(253, 253, 253, 0.85) 60%, rgba(255, 255, 255, 0.24) 100%),
+        url('https://images.unsplash.com/photo-1541339907198-e08756dedf3f?q=80&w=1200') no-repeat center right;
+    background-size: cover;
+    padding: 120px 8% 50px 8%;
+}
+
+.hero-content-struktur-sekolah {
+    max-width: 900px;
+    padding-left: 240px;
+}
+
+
+
+/**
+ * STYLES.CSS - STRUKTUR ORGANISASI SEKOLAH MAJU BERSAMA
+ * Penjelasan: File ini berisi semua styling CSS vanilla untuk struktur organisasi
+ * Dirancang agar responsive dan mirip dengan desain asli
+ */
+
+/* ============================================
+   1. RESET & VARIABEL GLOBAL
+   ============================================ */
+
+/**
+ * PENJELASAN:
+ * - Reset margin dan padding default dari browser
+ * - Mengatur font-family untuk seluruh halaman
+ * - Mengatur box-sizing agar padding dan border termasuk dalam width/height
+ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    /* Warna-warna utama dari desain */
+    --color-primary: #4C63A8;
+    /* Biru tua untuk level 1 */
+    --color-secondary: #6B8BB8;
+    /* Biru sedang untuk level 2 */
+    --color-tertiary: #8BA8C8;
+    /* Biru lebih muda untuk level 3 */
+    --color-level4: #5B7BB8;
+    /* Biru untuk level 4 */
+    --color-light: #F5F7FA;
+    /* Background terang */
+    --color-white: #FFFFFF;
+    /* Putih */
+    --color-text: #333333;
+    /* Teks gelap */
+    --color-border: #E0E0E0;
+    /* Garis border */
+
+    /* Ukuran spasi */
+    --spacing-xs: 5px;
+    --spacing-sm: 10px;
+    --spacing-md: 15px;
+    --spacing-lg: 20px;
+    --spacing-xl: 30px;
+    --spacing-xxl: 40px;
+
+    /* Font sizes */
+    --font-title: 28px;
+    --font-subtitle: 14px;
+    --font-body: 14px;
+    --font-name: 13px;
+}
+
+/* ============================================
+   2. BODY & LAYOUT DASAR
+   ============================================ */
+
+/**
+ * PENJELASAN:
+ * - Mengatur background dan font untuk seluruh halaman
+ * - line-height untuk readability yang lebih baik
+ * - overflow-x: hidden untuk mencegah scrollbar horizontal yang tidak perlu
+ */
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #F5F7FA 0%, #E8EEF5 100%);
+    color: var(--color-text);
+    line-height: 1.6;
+    min-height: 100vh;
+    padding: var(--spacing-lg);
+    overflow-x: hidden;
+}
+
+/* ============================================
+   3. CONTAINER UTAMA
+   ============================================ */
+
+/**
+ * PENJELASAN:
+ * - Container adalah wrapper utama yang membungkus semua konten
+ * - max-width membataasi lebar maksimal untuk readability
+ * - margin: 0 auto untuk menempatkan container di tengah
+ * - background putih dengan shadow untuk efek depth
+ */
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background: var(--color-white);
+    border-radius: 15px;
+    padding: var(--spacing-xxl);
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+}
+
+/* ============================================
+   4. HEADER & JUDUL
+   ============================================ */
+
+/**
+ * PENJELASAN:
+ * - .header: Memberi styling pada bagian header
+ * - text-align: center untuk menempatkan judul di tengah
+ * - padding bottom untuk memberikan jarak dengan konten
+ * - .title: Judul utama dengan font yang besar dan bold
+ * - .subtitle: Subjudul dengan warna yang lebih terang
+ */
+
+.header {
+    text-align: center;
+    padding-bottom: var(--spacing-xxl);
+    margin-bottom: var(--spacing-xxl);
+    border-bottom: 3px solid var(--color-primary);
+}
+
+.title {
+    font-size: var(--font-title);
+    font-weight: 700;
+    color: var(--color-primary);
+    margin-bottom: var(--spacing-sm);
+    letter-spacing: 1px;
+}
+
+.subtitle {
+    font-size: 16px;
+    color: var(--color-secondary);
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+/* ============================================
+   5. ORGANIZATIONAL CHART (STRUKTUR UTAMA)
+   ============================================ */
+
+/**
+ * PENJELASAN:
+ * - .organizational-chart: Container untuk seluruh struktur
+ * - display: flex & flex-direction: column untuk susunan vertikal
+ * - align-items: center untuk menempatkan semua elemen di tengah
+ */
+
+.organizational-chart {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-xl);
+}
+
+/* ============================================
+   6. LEVEL SYSTEM (Pengelompokan berdasarkan level)
+   ============================================ */
+
+/**
+ * PENJELASAN:
+ * - .level: Setiap level organisasi dibungkus dalam class ini
+ * - display: flex untuk fleksibilitas layout
+ * - align-items: center untuk vertikal alignment
+ * - justify-content: center untuk horizontal alignment
+ * - width: 100% untuk full width
+ */
+
+.level {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.level-1 {
+    margin-bottom: var(--spacing-lg);
+}
+
+.level-2 {
+    margin-bottom: var(--spacing-lg);
+}
+
+.level-3 {
+    margin-bottom: var(--spacing-lg);
+}
+
+.level-4 {
+    flex-direction: column;
+    gap: var(--spacing-xl);
+}
+
+.level-5 {
+    flex-direction: column;
+    gap: var(--spacing-lg);
+}
+
+/* ============================================
+   7. CARD STYLES (Styling untuk setiap kotak)
+   ============================================ */
+
+/**
+ * PENJELASAN:
+ * - .card: Base styling untuk semua kartu
+ * - position: relative untuk positioning elemen dalam
+ * - padding: memberikan ruang dalam kartu
+ * - border-radius: membuat sudut kartu rounded
+ * - box-shadow: memberikan efek 3D
+ * - transition: animasi smooth saat hover
+ */
+
+.card {
+    position: relative;
+    padding: var(--spacing-lg);
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 200px;
+    transition: all 0.3s ease;
+}
+
+/* Hover effect untuk interaktivitas */
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Varian warna card berdasarkan level */
+.card-primary {
+    background: linear-gradient(135deg, var(--color-primary) 0%, #5B73B8 100%);
+    color: var(--color-white);
+}
+
+.card-secondary {
+    background: linear-gradient(135deg, var(--color-secondary) 0%, #7B9BC8 100%);
+    color: var(--color-white);
+}
+
+.card-tertiary {
+    background: linear-gradient(135deg, var(--color-tertiary) 0%, #9BBBCC 100%);
+    color: var(--color-white);
+}
+
+.card-level-4 {
+    background: linear-gradient(135deg, var(--color-level4) 0%, #6B8BC8 100%);
+    color: var(--color-white);
+    min-width: 150px;
+    padding: var(--spacing-lg) var(--spacing-md);
+}
+
+/* ============================================
+   8. CARD CONTENT (Komponen dalam card)
+   ============================================ */
+
+/**
+ * PENJELASAN:
+ * - .card-number: Nomor level di bagian atas kartu
+ * - .card-icon: Icon emoji yang menunjukkan jenis posisi
+ * - .card-photo: Foto profil dengan rounded dan border
+ * - .card-name: Nama orang dalam kartu
+ * - .card-title: Jabatan orang dalam kartu
+ */
+
+.card-number {
+    font-size: 12px;
+    font-weight: 700;
+    background: rgba(255, 255, 255, 0.2);
+    padding: var(--spacing-sm) var(--spacing-md);
+    border-radius: 20px;
+    margin-bottom: var(--spacing-md);
+    letter-spacing: 0.5px;
+    display: inline-block;
+}
+
+.card-icon {
+    font-size: 40px;
+    margin: var(--spacing-md) 0;
+    display: block;
+}
+
+.card-photo {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: 3px solid rgba(255, 255, 255, 0.3);
+    object-fit: cover;
+    margin: var(--spacing-md) 0;
+}
+
+.card-name {
+    font-size: var(--font-name);
+    font-weight: 600;
+    margin: var(--spacing-sm) 0;
+}
+
+.card-title {
+    font-size: 12px;
+    font-weight: 500;
+    opacity: 0.95;
+    margin: var(--spacing-xs) 0;
+}
+
+.card-subtitle {
+    font-size: 11px;
+    opacity: 0.85;
+    margin-top: var(--spacing-xs);
+    font-style: italic;
+}
+
+/* ============================================
+   9. CONNECTOR LINES (Garis penghubung)
+   ============================================ */
+
+/**
+ * PENJELASAN:
+ * - Connector digunakan untuk menghubungkan antar level
+ * - .connector-vertical: Garis vertikal penghubung
+ * - .connector-horizontal: Garis horizontal penghubung
+ * - .connector-horizontal-container: Container untuk garis horizontal
+ */
+
+.connector {
+    background: var(--color-primary);
+    opacity: 0.6;
+}
+
+.connector-vertical {
+    width: 2px;
+    height: 30px;
+    margin: var(--spacing-lg) 0;
+}
+
+.connector-vertical-short {
+    width: 2px;
+    height: 20px;
+    background: var(--color-primary);
+    margin: 0 auto;
+    opacity: 0.6;
+}
+
+.connector-horizontal-container {
+    position: relative;
+    width: 100%;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.connector-horizontal {
+    position: absolute;
+    width: 80%;
+    height: 2px;
+    background: var(--color-primary);
+    opacity: 0.6;
+}
+
+/* ============================================
+   10. LEVEL 4 - KEPALA BIDANG
+   ============================================ */
+
+/**
+ * PENJELASAN:
+ * - .cards-grid: Grid layout untuk 5 kepala bidang
+ * - display: grid dengan 5 kolom (responsive)
+ * - gap: jarak antar kartu
+ * - auto-fit: responsif otomatis di ukuran kecil
+ */
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: var(--spacing-lg);
+    width: 100%;
+    padding: 0 var(--spacing-xl);
+}
+
+.bidang-name {
+    font-size: 13px;
+    font-weight: 600;
+    margin: var(--spacing-sm) 0;
+}
+
+.bidang-subtitle {
+    font-size: 11px;
+    opacity: 0.9;
+    margin: var(--spacing-xs) 0;
+}
+
+.large-icon {
+    font-size: 35px !important;
+    margin: var(--spacing-md) 0;
+}
+
+/* ============================================
+   11. LEVEL 5 - KAPRODI
+   ============================================ */
+
+/**
+ * PENJELASAN:
+ * - .kaprodi-header: Header untuk bagian kaprodi
+ * - .kaprodi-grid: Grid untuk 7 kaprodi
+ * - .kaprodi-card: Masing-masing kartu kaprodi
+ * - Grid responsive dengan auto-fit
+ */
+
+.kaprodi-header {
+    text-align: center;
+    margin-bottom: var(--spacing-lg);
+    width: 100%;
+}
+
+.kaprodi-header h3 {
+    font-size: 16px;
+    color: var(--color-primary);
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.kaprodi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: var(--spacing-lg);
+    width: 100%;
+    padding: 0 var(--spacing-lg);
+}
+
+.kaprodi-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: var(--spacing-md);
+    background: var(--color-light);
+    border-radius: 10px;
+    border: 1px solid var(--color-border);
+    transition: all 0.3s ease;
+}
+
+.kaprodi-card:hover {
+    background: #EEF2F8;
+    border-color: var(--color-primary);
+    transform: translateY(-3px);
+}
+
+.kaprodi-content {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+.kaprodi-photo {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: 2px solid var(--color-primary);
+    object-fit: cover;
+    margin-bottom: var(--spacing-sm);
+}
+
+.kaprodi-name {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--color-primary);
+    margin: var(--spacing-xs) 0;
+}
+
+.kaprodi-title {
+    font-size: 11px;
+    color: var(--color-text);
+    font-weight: 500;
+    margin: var(--spacing-xs) 0;
+}
+
+.kaprodi-subtitle {
+    font-size: 10px;
+    color: #888;
+    margin: var(--spacing-xs) 0;
+    font-style: italic;
+}
+
+/* ============================================
+   12. RESPONSIVE DESIGN
+   ============================================ */
+
+/**
+ * PENJELASAN:
+ * Media query untuk membuat halaman responsive di mobile
+ * Menyesuaikan ukuran font, padding, dan grid kolom
+ */
+
+@media (max-width: 1024px) {
+    .container {
+        padding: var(--spacing-lg);
+    }
+
+    .cards-grid {
+        grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    }
+
+    .kaprodi-grid {
+        grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    :root {
+        --font-title: 22px;
+        --font-body: 13px;
+        --spacing-lg: 15px;
+        --spacing-xl: 20px;
+    }
+
+    .container {
+        padding: var(--spacing-lg);
+        border-radius: 10px;
+    }
+
+    .header {
+        padding-bottom: var(--spacing-lg);
+        margin-bottom: var(--spacing-lg);
+    }
+
+    .card {
+        min-width: 160px;
+        padding: var(--spacing-md);
+    }
+
+    .card-photo {
+        width: 70px;
+        height: 70px;
+    }
+
+    .cards-grid {
+        grid-template-columns: repeat(3, 1fr);
+        padding: 0 var(--spacing-md);
+    }
+
+    .kaprodi-grid {
+        grid-template-columns: repeat(auto-fit, minmax(90px, 1fr));
+        padding: 0;
+    }
+
+    .connector-horizontal-container {
+        height: 30px;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: var(--spacing-md);
+    }
+
+    .container {
+        padding: var(--spacing-md);
+    }
+
+    .header {
+        padding-bottom: var(--spacing-lg);
+        margin-bottom: var(--spacing-lg);
+    }
+
+    .title {
+        font-size: 18px;
+    }
+
+    .subtitle {
+        font-size: 14px;
+    }
+
+    .card {
+        min-width: 140px;
+        padding: var(--spacing-md);
+    }
+
+    .card-photo {
+        width: 60px;
+        height: 60px;
+    }
+
+    .card-name {
+        font-size: 11px;
+    }
+
+    .cards-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: var(--spacing-md);
+        padding: 0;
+    }
+
+    .kaprodi-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: var(--spacing-md);
+        padding: 0;
+    }
+
+    .kaprodi-card {
+        padding: var(--spacing-sm);
+    }
+
+    .kaprodi-photo {
+        width: 50px;
+        height: 50px;
+    }
+
+    .connector-vertical {
+        height: 20px;
+        margin: var(--spacing-md) 0;
+    }
+
+    .connector-horizontal-container {
+        height: 25px;
+    }
+}
+
+/* ============================================
+   13. SCROLL SMOOTH & ANIMASI
+   ============================================ */
+
+/**
+ * PENJELASAN:
+ * - scroll-behavior: smooth untuk transisi scroll yang halus
+ * - Animasi fade-in untuk ketika halaman pertama kali dimuat
+ */
+
+html {
+    scroll-behavior: smooth;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.organizational-chart {
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+/* ============================================
+   14. PRINT STYLES (Untuk printing halaman)
+   ============================================ */
+
+/**
+ * PENJELASAN:
+ * Media print untuk styling saat halaman di-print
+ * Menghilangkan shadow dan mengatur background
+ */
+
+@media print {
+    body {
+        background: white;
+        padding: 0;
+    }
+
+    .container {
+        box-shadow: none;
+        padding: 20px;
+        max-width: 100%;
+    }
+
+    .card {
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+
+    .card:hover {
+        transform: none;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* --- CONTAINER --- */
+.struktur-sekolah {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 80px 20px;
+}
+
+/* --- SECTION TITLE --- */
+.section-title {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.section-title h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    color: var(--primary);
+    margin-bottom: 10px;
+    position: relative;
+    display: inline-block;
+}
+
+
+.section-title h2::after {
+    content: '';
+    position: absolute;
+    bottom: -8px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 4px;
+    background-color: var(--accent);
+    border-radius: 2px;
+}
+
+/* --- SEJARAH SECTION (SPLIT LAYOUT) --- */
+.history-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+    margin-bottom: 100px;
+}
+
+.history-image {
+    position: relative;
+}
+
+.history-image img {
+    width: 100%;
+    border-radius: 16px;
+    box-shadow: 0 20px 40px rgba(15, 23, 42, 0.1);
+}
+
+.history-image::before {
+    content: '';
+    position: absolute;
+    top: -15px;
+    left: -15px;
+    width: 100%;
+    height: 100%;
+    border: 3px solid var(--secondary);
+    border-radius: 16px;
+    z-index: -1;
+}
+
+.history-text h3 {
+    font-size: 1.8rem;
+    color: var(--primary);
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.history-text p {
+    color: var(--gray);
+    margin-bottom: 15px;
+    font-size: 1.05rem;
+    text-align: justify;
+}
+
+/* --- LEADERSHIP SECTION (CARD LAYOUT) --- */
+.leader-container {
+    background-color: white;
+    border-radius: 24px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
+    padding: 40px;
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    max-width: 900px;
+    margin: 0 auto 100px auto;
+    border-left: 6px solid var(--primary);
+}
+
+.leader-avatar {
+    flex-shrink: 0;
+    width: 200px;
+    height: 250px;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.leader-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.leader-info h3 {
+    font-size: 1.5rem;
+    color: var(--dark);
+    margin-bottom: 5px;
+    font-weight: 700;
+}
+
+.leader-info .title {
+    color: var(--secondary);
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+    display: block;
+}
+
+.leader-info p {
+    color: var(--gray);
+    font-style: italic;
+    font-size: 1.05rem;
+    position: relative;
+}
+
+/* --- STATS SECTION (COUNTER LAYOUT) --- */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    text-align: center;
+}
+
+.stat-card {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08);
+}
+
+.stat-number {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: var(--primary);
+    margin-bottom: 5px;
+}
+
+.stat-label {
+    font-size: 0.95rem;
+    color: var(--gray);
+    font-weight: 500;
+}
+
+/* RESPONSIF UNTUK LAYAR KECIL */
+@media (max-width: 768px) {
+    .history-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .leader-container {
+        flex-direction: column;
+        text-align: center;
+        padding: 30px 20px;
+    }
+
+    .leader-avatar {
+        width: 180px;
+        height: 180px;
+        border-radius: 50%;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}

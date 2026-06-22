@@ -1,0 +1,444 @@
+.hero-sambutan-kepala-sekolah {
+    position: relative;
+    background: linear-gradient(90deg, rgb(249, 249, 249) 40%, rgba(253, 253, 253, 0.85) 60%, rgba(255, 255, 255, 0.24) 100%),
+        url('https://images.unsplash.com/photo-1541339907198-e08756dedf3f?q=80&w=1200') no-repeat center right;
+    background-size: cover;
+    padding: 130px 8% 40px 8%;
+}
+
+.hero-content-sambutan-kepala-sekolah {
+    max-width: 900px;
+    padding-left: 240px;
+}
+
+
+.hero-sambutan-kepala-sekolah h1 {
+    margin-top: 8px;
+    font-size: 42px;
+    line-height: 1.08;
+    font-weight: 800;
+    color: #08163d;
+}
+
+
+.hero-sambutan-kepala-sekolah p {
+    max-width: 560px;
+    color: #334155;
+    line-height: 1.9;
+    font-size: 15px;
+}
+
+
+
+.container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+
+/* ==========================================================================
+   MAIN LAYOUT (SPLIT 2 COLUMNS)
+   ========================================================================== */
+.main-content {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: 48px;
+    align-items: start;
+    padding-bottom: 64px;
+    margin-top: 70px;
+    padding: 0 410px;
+}
+
+/* Left Column (Image & Tag) */
+.content-left {
+    grid-column: span 5;
+    position: relative;
+    margin-bottom: 40px;
+    /* Jarak untuk mobile view */
+}
+
+.photo-bg-decorator {
+    position: absolute;
+    top: -24px;
+    left: -24px;
+    width: 100%;
+    height: 105%;
+    background-color: #D3E3F8;
+    border-radius: 24px;
+    z-index: 0;
+}
+
+.photo-wrapper {
+    position: relative;
+    z-index: 1;
+    background-color: #ffffff;
+    border-radius: 24px;
+    padding: 8px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05);
+}
+
+.kepsek-img {
+    border-radius: 16px;
+    width: 100%;
+    height: auto;
+    display: block;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+}
+
+.name-tag {
+    position: absolute;
+    bottom: -24px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+    width: 80%;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.name-top {
+    background-color: #0D3A85;
+    border-radius: 12px 12px 0 0;
+    padding: 12px;
+    text-align: center;
+}
+
+.name-top h3 {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.name-bottom {
+    background-color: #F5A623;
+    border-radius: 0 0 12px 12px;
+    padding: 8px;
+    text-align: center;
+}
+
+.name-bottom p {
+    color: #072254;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+/* Right Column (Text Content) */
+.content-right {
+    grid-column: span 7;
+}
+
+.page-title {
+    font-size: 36px;
+    font-weight: 800;
+    color: #0D3A85;
+    line-height: 1.2;
+    margin-bottom: 8px;
+}
+
+.page-subtitle {
+    font-size: 24px;
+    font-weight: 700;
+    color: #F5A623;
+    margin-bottom: 24px;
+}
+
+.quote-box {
+    background-color: #F1F5F9;
+    border-left: 4px solid #F5A623;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 24px;
+    position: relative;
+}
+
+.quote-icon {
+    color: #F5A623;
+    font-size: 20px;
+    position: absolute;
+    top: 16px;
+    left: 16px;
+    opacity: 0.4;
+}
+
+.quote-text {
+    font-size: 18px;
+    font-weight: 500;
+    color: #072254;
+    font-style: italic;
+    padding-left: 32px;
+}
+
+.speech-text {
+    color: #475569;
+    font-size: 16px;
+    line-height: 1.7;
+    text-align: justify;
+}
+
+.speech-text p {
+    margin-bottom: 16px;
+}
+
+/* Sub-Flex layout (Signature & Visi Card) */
+.flex-footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 24px;
+    margin-top: 32px;
+}
+
+.signature-section {
+    color: #475569;
+}
+
+.signature-font {
+    font-family: 'Playwrite IS', cursive;
+    font-size: 24px;
+    color: #072254;
+    margin: 12px 0;
+}
+
+.signature-name {
+    font-weight: 700;
+    color: #072254;
+}
+
+.vision-card {
+    background-color: #ffffff;
+    border: 1px solid #F1F5F9;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05);
+    min-width: 280px;
+}
+
+.vision-title {
+    font-weight: 700;
+    color: #072254;
+    text-align: center;
+    margin-bottom: 16px;
+}
+
+.vision-icons {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+}
+
+.icon-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.icon-circle {
+    width: 40px;
+    height: 40px;
+    background-color: #EFF6FF;
+    color: #0D3A85;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+}
+
+.icon-item span {
+    font-size: 12px;
+    font-weight: 600;
+    text-align: center;
+    color: #072254;
+    line-height: 1.2;
+}
+
+
+
+/* ==========================================================================
+   RESPONSIVE (MEDIA QUERIES)
+   ========================================================================== */
+@media (max-width: 1024px) {
+    .main-content {
+        grid-template-columns: 1fr;
+    }
+
+    .content-left {
+        grid-column: span 12;
+        max-width: 450px;
+        margin: 0 auto 48px auto;
+        width: 100%;
+    }
+
+    .content-right {
+        grid-column: span 12;
+    }
+}
+
+/* ==========================================================================
+   MEDIA QUERY KHUSUS SAMBUTAN KEPSEK (Maksimal 768px)
+   ========================================================================== */
+@media (max-width: 768px) {
+
+    /* (Bawaan Menu Aslimu - Jangan dihapus) */
+    .nav-links {
+        display: none !important;
+    }
+
+    /* ==========================================
+       1. PERBAIKAN HERO SECTION
+       ========================================== */
+    .hero-sambutan-kepala-sekolah {
+        padding: 100px 5% 40px 5% !important;
+        /* Sesuaikan jarak atas-bawah */
+        background-position: center !important;
+        /* Pusatkan gambar background */
+    }
+
+    .hero-content-sambutan-kepala-sekolah {
+        padding-left: 0 !important;
+        /* HAPUS padding 240px yang merusak tampilan HP */
+        text-align: center !important;
+        /* Rata tengah agar estetik di mobile */
+    }
+
+    .hero-sambutan-kepala-sekolah h1 {
+        font-size: 28px !important;
+        /* Perkecil dari 42px */
+        line-height: 1.2 !important;
+    }
+
+    .hero-sambutan-kepala-sekolah p {
+        font-size: 13px !important;
+        margin: 10px auto 0 auto !important;
+        /* Pusatkan paragraf */
+    }
+
+
+    /* ==========================================
+       2. PERBAIKAN MAIN LAYOUT & PADDING
+       ========================================== */
+    .main-content {
+        grid-template-columns: 1fr !important;
+        /* Paksa menjadi 1 kolom ke bawah */
+        padding: 0 20px !important;
+        /* HAPUS padding gila 410px, ganti ke 20px aman HP */
+        margin-top: 40px !important;
+        gap: 30px !important;
+        /* Jarak antara foto dan teks sambutan */
+    }
+
+    /* Modifikasi Kotak Foto Kepsek */
+    .content-left {
+        width: 85% !important;
+        /* Kecilkan sedikit lebarnya agar ornamen biru di belakang terlihat */
+        margin: 0 auto 30px auto !important;
+        /* Pusatkan posisi foto di tengah layar */
+    }
+
+    .name-top h3 {
+        font-size: 15px !important;
+    }
+
+    /* Perkecil nama kepsek */
+    .name-bottom p {
+        font-size: 12px !important;
+    }
+
+    /* Perkecil jabatan */
+
+
+    /* ==========================================
+       3. PENYUSUTAN TYPOGRAPHY (TEKS SAMBUTAN)
+       ========================================== */
+    .content-right {
+        text-align: center !important;
+        /* Judul dibuat ke tengah */
+    }
+
+    .page-title {
+        font-size: 22px !important;
+        /* Judul halaman dikecilkan */
+    }
+
+    .page-subtitle {
+        font-size: 16px !important;
+        margin-bottom: 20px !important;
+    }
+
+    /* Kotak Kutipan (Quote) */
+    .quote-box {
+        padding: 15px !important;
+        text-align: left !important;
+    }
+
+    .quote-text {
+        font-size: 13px !important;
+        /* Teks kutipan diperkecil */
+        padding-left: 28px !important;
+    }
+
+    /* Paragraf Utama Sambutan */
+    .speech-text {
+        font-size: 13px !important;
+        /* Standar ukuran baca artikel di HP */
+        line-height: 1.6 !important;
+        text-align: left !important;
+        /* Teks panjang harus rata kiri agar mudah dibaca */
+    }
+
+
+    /* ==========================================
+       4. FLEXBOX TANDA TANGAN & KARTU VISI
+       ========================================== */
+    .flex-footer-content {
+        display: flex !important;
+        flex-direction: column !important;
+        /* Susun tanda tangan dan kartu ke bawah */
+        align-items: center !important;
+        /* Pusatkan keduanya */
+        gap: 30px !important;
+        margin-top: 20px !important;
+    }
+
+    .signature-section {
+        text-align: center !important;
+    }
+
+    .signature-font {
+        font-size: 20px !important;
+        /* Font latin diperkecil */
+    }
+
+    /* Penyesuaian Kartu Visi */
+    .vision-card {
+        width: 100% !important;
+        /* Pastikan kartu mengambil lebar penuh di HP */
+        padding: 15px !important;
+        box-sizing: border-box;
+    }
+
+    .vision-title {
+        font-size: 14px !important;
+        margin-bottom: 12px !important;
+    }
+
+    .vision-icons {
+        gap: 10px !important;
+        justify-content: space-around !important;
+        /* Sebar 3 ikon rata agar estetik */
+    }
+
+    .icon-circle {
+        width: 35px !important;
+        /* Perkecil bulatan ikon */
+        height: 35px !important;
+        font-size: 15px !important;
+    }
+
+    .icon-item span {
+        font-size: 10.5px !important;
+        /* Perkecil teks di bawah ikon (Karakter Kuat, dll) */
+    }
+}

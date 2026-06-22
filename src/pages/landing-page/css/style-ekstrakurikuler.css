@@ -1,0 +1,267 @@
+.ekstrakulikuler {
+    min-height: 84vh;
+    height: auto;
+    padding: 50px 10px;
+    text-align: center;
+}
+
+.ekstrakulikuler h2 {
+    font-size: 28px;
+    margin-bottom: 40px;
+    color: #1e3a5f;
+}
+
+.ekstrakulikuler .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+
+.ekstrakulikuler .icon {
+    font-size: 40px;
+    color: #1e3a5f;
+    margin-bottom: 20px;
+}
+
+
+
+.osis_card {
+    background: #4d6afd;
+    padding: 25px 40px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+    transition: 0.3s ease;
+}
+
+.card-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+    width: 100%;
+    height: 100%;
+    box-sizing: border-box;
+}
+
+.osis_card h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+.osis_card p {
+    font-size: 14px;
+    color: #ffffff;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.paskibra_card {
+    background: #00a0c0;
+    padding: 25px 20px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+    transition: 0.3s ease;
+}
+
+.paskibra_card h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+.paskibra_card p {
+    font-size: 14px;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+.futsal_card {
+    background: #ff9b4e;
+    padding: 25px 20px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+    transition: 0.3s ease;
+}
+
+.futsal_card h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+.futsal_card p {
+    font-size: 14px;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+.hadroh_card {
+    background: #0bd400;
+    padding: 25px 20px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+    transition: 0.3s ease;
+}
+
+
+.hadroh_card h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+.hadroh_card p {
+    font-size: 14px;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+.pmr_card {
+    background: #f83434;
+    padding: 25px 20px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+    transition: 0.3s ease;
+}
+
+.pmr_card h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+.pmr_card p {
+    font-size: 14px;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+.pramuka_card {
+    background: #049d34;
+    padding: 25px 20px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+    transition: 0.3s ease;
+}
+
+.pramuka_card h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+.pramuka_card p {
+    font-size: 14px;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+.rohis_card {
+    background: #782caa;
+    padding: 25px 20px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+    transition: 0.3s ease;
+}
+
+.rohis_card h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+.rohis_card p {
+    font-size: 14px;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+.voli_card {
+    background: #b2ea18;
+    padding: 25px 20px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+    transition: 0.3s ease;
+}
+
+.voli_card h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+.voli_card p {
+    font-size: 14px;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+/* ==========================================================================
+   MEDIA QUERY KHUSUS EKSTRAKURIKULER RESPONSIVE (Maksimal 768px)
+   ========================================================================== */
+@media (max-width: 768px) {
+
+    /* 1. PENYESUAIAN SECTION UTAMA & JUDUL */
+    .ekstrakulikuler {
+        padding: 35px 12px !important;
+        /* Longgarkan jarak atas-bawah, beri ruang aman di kanan-kiri */
+    }
+
+    .ekstrakulikuler h2 {
+        font-size: 22px !important;
+        /* Judul seksi diperkecil dari 28px agar pas di hp */
+        margin-bottom: 25px !important;
+    }
+
+
+    /* 2. PAKSA GRID MENJADI 2 KOLOM KE SAMPING */
+    .ekstrakulikuler .grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+        /* Mengunci layout menjadi 2 kolom berdampingan */
+        gap: 12px !important;
+        /* Rapatkan celah antar kotak agar hemat tempat di layar kecil */
+        padding: 0 5px;
+    }
+
+
+    /* 3. KECILKAN UKURAN BULK/BANTALAN SEMUA CARD */
+    .osis_card,
+    .paskibra_card,
+    .pramuka_card,
+    .pmr_card,
+    .rohis_card,
+    .futsal_card,
+    .voli_card,
+    .hadroh_card {
+        padding: 20px 12px !important;
+        /* Sempitkan padding dalam (sebelumnya 25px 40px/20px) */
+        border-radius: 14px !important;
+        /* Sudut lengkungan sedikit dipertajam agar lebih clean di HP */
+    }
+
+
+    /* 4. MENGECILKAN UKURAN ELEMEN DI DALAM CARD (ESTETIK) */
+    .ekstrakulikuler .icon {
+        font-size: 26px !important;
+        /* Ukuran emoji diturunkan dari 40px agar tidak terlalu mencolok */
+        margin-bottom: 10px !important;
+        /* Dekatkan jarak emoji dengan judul ekstrakurikuler */
+    }
+
+    .ekstrakulikuler .grid h3 {
+        font-size: 14px !important;
+        /* Nama ekskul (OSIS, PASKIBRA, dll) diperkecil dari 18px */
+        margin-bottom: 6px !important;
+        letter-spacing: 0.5px;
+    }
+
+    .ekstrakulikuler .grid p {
+        font-size: 11px !important;
+        /* Teks penjelasan diturunkan ke 11px agar muat banyak tanpa merusak kotak */
+        line-height: 1.4 !important;
+        /* Atur kerapatan baris kalimat agar nyaman dibaca di layar HP */
+    }
+}

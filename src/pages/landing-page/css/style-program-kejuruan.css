@@ -1,0 +1,169 @@
+.jurusan-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 30px;
+    max-width: 1100px;
+    font-size: 14px;
+    margin: auto;
+}
+
+.jurusan {
+    padding: 30px 20px;
+    text-align: center;
+    min-height: 60vh;
+    height: auto;
+}
+
+.jurusan-title {
+    text-align: center;
+    font-size: 38px;
+    margin-bottom: 40px;
+    display: block;
+}
+/* GRID */
+
+
+/* CARD */
+.jurusan-card {
+    background: #fff;
+    border-radius: 16px;
+    overflow: hidden;
+    padding: 0;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+    transition: 0.35s ease;
+    position: relative;
+}
+
+.jurusan-card:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+}
+
+/* HEADER */
+.jurusan-card-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 18px;
+    width: 100%;
+    color: white;
+    font-weight: 600;
+    margin: 0;
+}
+
+/* ICON */
+.jurusan-card-header i {
+    font-size: 20px;
+    background: rgba(255, 255, 255, 0.2);
+    padding: 10px;
+    border-radius: 8px;
+}
+
+/* TITLE */
+.jurusan-card-header h3 {
+    font-size: 16px;
+    margin: 0;
+}
+
+/* TEXT */
+.jurusan-card p {
+    padding: 20px;
+    font-size: 13px;
+    color: #555;
+    line-height: 1.6;
+}
+
+/* GRADIENT WARNA */
+.jurusan-card:nth-child(1) .jurusan-card-header {
+    background: linear-gradient(135deg, #1e73be, #2c3e90);
+}
+
+.jurusan-card:nth-child(2) .jurusan-card-header {
+    background: linear-gradient(135deg, #ff8c00, #ffc107);
+}
+
+.jurusan-card:nth-child(3) .jurusan-card-header {
+    background: linear-gradient(135deg, #e84393, #fd79a8);
+}
+
+.jurusan-card:nth-child(4) .jurusan-card-header {
+    background: linear-gradient(135deg, #6c5ce7, #a29bfe);
+}
+
+.jurusan-card:nth-child(5) .jurusan-card-header {
+    background: linear-gradient(135deg, #00b894, #00cec9);
+}
+
+.jurusan-card:nth-child(6) .jurusan-card-header {
+    background: linear-gradient(135deg, #00ffcc, #28ff6c);
+}
+
+.jurusan-card:nth-child(7) .jurusan-card-header {
+    background: linear-gradient(135deg, #d63031, #e17055);
+}
+
+.jurusan-card:nth-child(8) .jurusan-card-header {
+    background: linear-gradient(135deg, #0984e3, #74b9ff);
+}
+
+/* ==========================================================================
+   MEDIA QUERY KHUSUS JURUSAN  (Maksimal 768px)
+   ========================================================================== */
+@media (max-width: 768px) {
+
+    /* ==========================================
+       1. SECTION PROGRAM KEJURUAN
+       ========================================== */
+    .jurusan {
+        padding: 40px 15px !important;
+        /* Sesuaikan jarak aman tepi layar HP */
+        min-height: auto !important;
+    }
+
+    .jurusan-title {
+        font-size: 22px !important;
+        /* Perkecil dari 38px agar tidak memenuhi layar */
+        margin-bottom: 25px !important;
+    }
+
+    /* KUNCI: Paksa grid menjadi 2 baris ke samping */
+    .jurusan-grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 12px !important;
+        /* Rapatkan celah dari 30px menjadi 12px */
+    }
+
+    /* Penyesuaian Header Card (Bagian yang ada warna gradien) */
+    .jurusan-card-header {
+        padding: 12px 10px !important;
+        /* Kurangi padding dari 18px */
+        gap: 6px !important;
+        /* Dekatkan ikon dengan teks */
+        flex-direction: column !important;
+        /* Ubah ikon dan teks menjadi atas-bawah agar lebih rapi di kotak sempit */
+        text-align: center !important;
+    }
+
+    .jurusan-card-header i {
+        font-size: 18px !important;
+        padding: 8px !important;
+        /* Kecilkan kotak background transparan pada ikon */
+    }
+
+    .jurusan-card-header h3 {
+        font-size: 13px !important;
+        /* Singkatan jurusan (TKJ, AKL) diperkecil */
+    }
+
+    /* Penyesuaian Teks Deskripsi Card */
+    .jurusan-card p {
+        padding: 12px 10px !important;
+        /* Kurangi padding dari 20px */
+        font-size: 11px !important;
+        /* Skala teks diturunkan dari 13px agar muat */
+        line-height: 1.4 !important;
+    }
+
+
+   
+}

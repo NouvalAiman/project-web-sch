@@ -1,0 +1,364 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.footer {
+    background: linear-gradient(to right, #06264b, #0b2f58, #06264b);
+    color: #fff;
+}
+
+.footer-line {
+    height: 2px;
+    background: #fbff16;
+}
+
+.footer-wrapper {
+    max-width: 1100px;
+    margin: auto;
+    padding: 48px 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 50px;
+}
+
+.footer-col {
+    min-width: 140px;
+}
+
+.footer-colmn {
+    display: flex;
+    flex-direction: row; /* Membuat Useful Links & Info berjejer ke samping di laptop */
+    gap: 60px;           /* Memberikan jarak horizontal antar kedua menu */
+}
+
+.footer-about {
+    width: 320px;
+}
+
+.footer-about h2 {
+    font-size: 25px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    margin-top: 10px;
+    line-height: 1.3;
+}
+
+.footer-about p {
+    color: #d6dce4;
+    font-size: 14px;
+    line-height: 2;
+    margin-bottom: 2px;
+}
+
+.footer-col h3 {
+    color: #f2ba00;
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 22px;
+    letter-spacing: 0.5px;
+}
+
+.footer-col ul {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.footer-col ul li {
+    margin-bottom: 16px;
+}
+
+.footer-col ul li a {
+    color: #d6dce4;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.footer-col ul li a:hover {
+    color: #f2d300;
+}
+
+.footer-link {
+    color: #d6dce4;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.footer-link:hover {
+    color: #ffe852;
+}
+
+
+.footer-map {
+    width: 230px;
+}
+
+.map-frame {
+    width: 230px;
+    height: 150px;
+    overflow: hidden;
+    border-radius: 4px;
+}
+
+.map-frame iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.footer-bottom {
+    max-width: 1100px;
+    margin: auto;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    text-align: center;
+    padding: 28px 0;
+    font-size: 14px;
+    color: #d6dce4;
+}
+
+.footer-bottom span {
+    color: #f2d300;
+    font-weight: bold;
+}
+
+
+
+.title-sosmed-footer h3 {
+    font-size: 16px;
+    font-weight: 700;
+    color: #0f2c59;
+    margin-bottom: 25px;
+    color: #000000;
+}
+
+.sosmed-flex-footer {
+    display: flex;
+    gap: 22px;
+    margin-top: 15px;
+}
+
+.info-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+}
+
+/* Varian Warna Ikon */
+.icon-blue {
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+.icon-green {
+    background: #f0fdf4;
+    color: #16a34a;
+}
+
+.icon-orange {
+    background: #fff7ed;
+    color: #ea580c;
+}
+
+.icon-red {
+    background: #fef2f2;
+    color: #dc2626;
+}
+
+.icon-purple {
+    background: #faf5ff;
+    color: #9333ea;
+}
+
+
+.sosmed-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 16px;
+    transition: transform 0.2s;
+}
+
+.sosmed-icon:hover {
+    transform: scale(1.08);
+}
+
+.ig {
+    background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+}
+
+.fb {
+    background: #1877f2;
+}
+
+.yt {
+    background: #ff0000;
+}
+
+.tt {
+    background: #000000;
+}
+
+
+/* ==========================================================================
+   MEDIA QUERY KHUSUS FOOTER RESPONSIVE (Maksimal 768px)
+   ========================================================================== */
+@media (max-width: 768px) {
+
+    /* 1. MENGUBAH UTAMA LAYOUT FLEXBOX KE BAWAH */
+    .footer {
+        padding: 40px 5% 20px 5% !important;
+        /* Longgarkan padding atas-bawah, batasi kanan-kiri */
+    }
+
+    .footer-wrapper {
+        display: flex !important;
+        flex-direction: column !important;
+        /* Susun elemen utama menumpuk ke bawah (About -> Links Grid -> Maps) */
+        align-items: center !important;
+        /* Pusatkan komponen flexbox di HP */
+        text-align: center !important;
+        /* Buat semua teks rata tengah secara umum */
+        gap: 35px !important;
+        /* Jarak renggang antar seksi colom footer */
+    }
+
+    .footer-col {
+        width: 100% !important;
+        /* Default elemen lain (About & Maps) mengambil lebar penuh */
+    }
+
+    /* ==========================================
+       🔥 TAMBAHAN BARU: PAKSA MENU KE SAMPING
+       ========================================== */
+    .footer-colmn {
+        display: flex !important;
+        flex-direction: row !important; /* Paksa Useful Links & Info berjejer ke samping */
+        justify-content: space-between !important; /* Beri jarak otomatis di tengah keduanya */
+        width: 100% !important;
+        gap: 15px !important; /* Celah antar dua kolom menu */
+        margin: 10px 0 !important;
+    }
+
+    /* Batalkan width 100% khusus untuk kolom di dalam footer-colmn */
+    .footer-colmn .footer-col {
+        width: 47% !important;
+        /* Masing-masing menu ambil 47% lebar agar muat */
+        text-align: left !important;
+        /* Rata kiri agar jauh lebih rapi saat berdampingan */
+    }
+
+    /* Ubah list tautan agar ikut rata kiri (tidak center lagi) */
+    .footer-colmn .footer-col ul {
+        align-items: flex-start !important;
+        /* Menjajajarkan teks link ke kiri */
+        gap: 8px !important;
+        /* Sedikit dirapatkan jarak atas-bawahnya */
+    }
+
+    /* Perkecil teks tautan khusus menu ini agar lebih imut dan tidak sesak */
+    .footer-colmn .footer-col ul li a {
+        font-size: 13px !important;
+        margin-left: 10px !important;
+    }
+
+    /* ========================================== */
+
+
+    /* 2. MENGECILKAN UKURAN TEKS UTAMA (ESTETIK & MINIMALIS) */
+    .footer-about h2 {
+        font-size: 18px !important;
+        /* Perkecil ukuran nama sekolah utama */
+        letter-spacing: 1px;
+        margin-bottom: 12px !important;
+        margin-left: 10px !important;
+        text-align: left !important;
+    }
+
+    .footer-col h3 {
+        font-size: 15px !important;
+        /* Perkecil judul menu (Useful Links & Information) */
+        margin-bottom: 12px !important;
+        letter-spacing: 0.5px;
+        margin-left: 10px !important;
+    }
+
+    /* Target mengecilkan teks alamat dan kontak */
+    .footer-col p {
+        font-size: 13px !important;
+        line-height: 1.6 !important;
+        text-align: left !important;
+        margin-left: 10px !important;
+    }
+
+
+    /* 3. MENYELARASKAN & MENGECILKAN FLEXBOX SOSIAL MEDIA */
+    .sosmed-flex-footer {
+        display: flex !important;
+        gap: 15px !important;
+        margin-top: 20px !important;
+        text-align: left !important;
+        margin-bottom: 5px !important;
+        margin-left: 20px !important;
+    }
+
+    .sosmed-icon {
+        width: 35px !important;
+        /* Kecilkan diameter lingkaran ikon (Desktop biasanya >40px) */
+        height: 35px !important;
+        font-size: 14px !important;
+        /* Perkecil lambang logo di dalamnya */
+    }
+
+
+    /* 4. JINAKKAN UKURAN MAPS AGAR RESPONSIF, LEBIH BESAR & CENTER */
+    .footer-map {
+        width: 100% !important;
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important; /* Memaksa judul H3 dan Map ke posisi tengah */
+        padding: 0 !important;          /* Reset padding */
+    }
+    .footer-map h3 {
+        margin-left: 0 !important;     /* Reset margin kiri agar tidak miring */
+        text-align: center !important;  /* Judul 'LOCATION' menjadi rata tengah */
+        margin-bottom: 15px !important;
+    }
+
+    .map-frame {
+        width: 90% !important;         /* Membuat lebar map lebih besar (90% dari lebar HP) */
+        max-width: 500px !important;   /* Batas aman agar tidak terlalu lebar di HP landscape */
+        height: 230px !important;      /* Menaikkan tinggi map agar lebih besar dan puas dilihat */
+        margin: 0 auto !important;     /* Memastikan posisi box frame berada di tengah */
+        border-radius: 12px !important;/* Memberikan sudut tumpul pada frame luar */
+        overflow: hidden !important;
+    }
+
+    .map-frame iframe {
+        width: 100% !important;        /* Mengikuti lebar map-frame (90%) */
+        height: 100% !important;       /* Mengikuti tinggi map-frame (230px) */
+        border-radius: 12px !important;
+        box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15); /* Memberikan bayangan agar makin estetik */
+    }
+
+    /* 5. PENYESUAIAN BARIS COPYRIGHT */
+    .footer-bottom {
+        margin-top: 30px !important;
+        padding-top: 20px !important;
+        font-size: 11px !important;
+        /* Perkecil teks info hak cipta */
+        text-align: center !important;
+        line-height: 1.6;
+    }
+}
